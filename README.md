@@ -6,8 +6,6 @@ Aplikasi pembaca daftar berita ringan yang dibangun menggunakan framework Flutte
 
 ![Tampilan Aplikasi Berita](assets/screenshot.png)
 
-*(Catatan: Ganti jalur gambar di atas dengan lokasi tangkapan layar pada repositori Anda).*
-
 Aplikasi ini menampilkan judul utama pada AppBar ("Aplikasi Berita") yang diikuti oleh daftar artikel dalam bentuk kartu vertikal yang dapat digulir (*scrollable*). Setiap kartu memuat judul artikel dengan cetak tebal dan ringkasan isi di bawahnya.
 
 ## Fitur Utama
