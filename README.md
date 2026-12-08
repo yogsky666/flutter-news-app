@@ -34,12 +34,12 @@ Pastikan Flutter SDK sudah terpasang di perangkat Anda.
 
 1. Kloning repositori ini ke komputer lokal:
    ```bash
-   git clone https://github.com/username-anda/nama-repositori.git
+   git clone https://github.com/yogskyy/flutter-news-app.git
    ```
 
 2. Masuk ke direktori proyek:
    ```bash
-   cd nama-repositori
+   cd flutter-news-app
    ```
 
 3. Unduh semua paket dependensi yang dibutuhkan:
